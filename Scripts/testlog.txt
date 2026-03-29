@@ -1,0 +1,4 @@
+ERROR: connection failed
+WARNING: disk space low
+INFO: server started
+ERROR: timeout occurred

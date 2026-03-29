@@ -1,0 +1,30 @@
+==============================================
+  MY OPEN SOURCE MANIFESTO
+  Generated on: 29 March 2026
+  By: tarun_jaiswal
+==============================================
+
+  Every day, I rely on Chat Gpt — a tool built
+  not for profit, but for people. It was
+  created by contributors who believed that
+  knowledge should be shared, not locked away.
+
+  To me, freedom means For me Freedom is that no one should tell u what to do.. That is the
+  same freedom that open source gives every
+  developer: the freedom to read, to change,
+  to learn, and to share without permission.
+
+  One day, I intend to build I would feel happy to contribute everything i can to the Society and release
+  it openly — because I have benefited from
+  the work of those who shared before me.
+  Standing on the shoulders of giants means
+  I owe it to the next person to do the same.
+
+  Python taught me that a language shaped by
+  community, governed by consensus, and given
+  away freely can become the most widely used
+  language in the world. That is the power
+  of open source.
+
+  — tarun_jaiswal, 29 March 2026
+==============================================
